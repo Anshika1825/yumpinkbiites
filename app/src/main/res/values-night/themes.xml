@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Dark Mode. -->
+    <style name="Base.Theme.Miniproject" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- We will use the same light aesthetic even in dark mode for consistency -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="android:windowBackground">@color/backgroundColor</item>
+        <item name="android:statusBarColor">@color/primaryColor</item>
+    </style>
+</resources>

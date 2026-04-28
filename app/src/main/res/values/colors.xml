@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Girly Aesthetic Theme Colors -->
+    <color name="primaryColor">#FF85A2</color> <!-- Soft Candy Pink -->
+    <color name="primaryVariant">#FF5C81</color> <!-- Darker Pink -->
+    <color name="secondaryColor">#FFD1DC</color> <!-- Pastel Pink -->
+    <color name="accentColor">#FFB7B2</color> <!-- Peach/Coral -->
+
+    <!-- Background & Surface -->
+    <color name="backgroundColor">#FFF0F3</color> <!-- Very Light Pink Background -->
+    <color name="surfaceColor">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#4A4A4A</color> <!-- Dark Grey for readability -->
+    <color name="textSecondary">#8E8E8E</color>
+    <color name="textWhite">#FFFFFF</color>
+
+    <!-- UI Elements -->
+    <color name="black">#2D2D2D</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#FF6B6B</color>
+    <color name="green">#6BCB77</color>
+    <color name="gray_light">#F1F1F1</color>
+
+    <!-- New Aesthetic Colors -->
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="dividerColor">#E0E0E0</color>
+</resources>
